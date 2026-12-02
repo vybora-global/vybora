@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090912">
+<title>VYBORA - Connect Beyond Limits</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #090912;
+  color: white;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  border-bottom: 1px solid #29243b;
+}
+
+.logo {
+  font-size: 29px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg,#a855f7,#3b82f6);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 78vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 35px 20px;
+  background: radial-gradient(
+    ellipse at 50% 40%,
+    #39205f 0%,
+    #151128 40%,
+    #090912 75%
+  );
+}
+
+.hero h1 {
+  font-size: clamp(42px,9vw,76px);
+  font-weight: 900;
+  margin-bottom: 18px;
+}
+
+.hero h1 span {
+  background: linear-gradient(90deg,#c084fc,#60a5fa);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: #c5bed7;
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 550px;
+}
+
+.buttons {
+  display: flex;
+  gap: 14px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn {
+  padding: 15px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.primary {
+  background: linear-gradient(90deg,#9333ea,#2563eb);
+  color: white;
+}
+
+.secondary {
+  border: 1px solid #76618f;
+  color: white;
+}
+
+.features {
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(200px,1fr)
+  );
+  gap: 18px;
+}
+
+.card {
+  background: #151322;
+  border: 1px solid #302542;
+  padding: 28px 18px;
+  border-radius: 18px;
+}
+
+.card h3 {
+  color: #c084fc;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #aaa;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #888;
+  border-top: 1px solid #29243b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">VYBORA</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Explore</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Welcome to <span>VYBORA</span></h1>
+
+  <p>
+    Your world. Your people. Your vibe.
+    Connect with people, share your moments
+    and discover a world without limits.
+  </p>
+
+  <div class="buttons">
+    <a class="btn primary" href="#features">
+      Discover VYBORA
+    </a>
+
+    <a class="btn secondary" href="#features">
+      Explore More
+    </a>
+  </div>
+</section>
+
+<section class="features" id="features">
+  <h2>Discover Your Social World</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>🌍 Connect</h3>
+      <p>
+        Meet people and build connections
+        around the world.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🎬 Create</h3>
+      <p>
+        Share your photos, videos
+        and special moments.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>💜 Explore</h3>
+      <p>
+        Discover new creators, ideas
+        and communities.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 VYBORA. All rights reserved.</p>
+  <p>Connect Beyond Limits.</p>
+</footer>
+
+</body>
+</html>
